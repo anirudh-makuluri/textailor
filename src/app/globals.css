@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0f0f12;
+  --foreground: #e8e6e3;
+  --card: #18181c;
+  --card-foreground: #e8e6e3;
+  --primary: #c9a227;
+  --primary-foreground: #0f0f12;
+  --muted: #25252a;
+  --muted-foreground: #9b98a1;
+  --border: #2d2d33;
+  --ring: #c9a227;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-[var(--border)];
+  }
+}
+
+/* CodeMirror overrides */
+.cm-editor {
+  @apply rounded-md border border-[var(--border)] bg-[var(--card)];
+}
+.cm-scroller {
+  @apply font-mono text-sm;
+}
